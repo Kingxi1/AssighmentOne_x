@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_margin">12dp</dimen>
+    <dimen name="tile_spacing">8dp</dimen>
+    <dimen name="banner_text_padding">12dp</dimen>
+    <dimen name="tile_radius">8dp</dimen>
+    <dimen name="tile_inner_padding">16dp</dimen>
+</resources>
