@@ -86,11 +86,14 @@
                 android:layout_rowWeight="1"
                 android:layout_columnWeight="1">
 
-                <!-- square icon area -->
+                <!-- square icon area (selector + clickable) -->
                 <ImageView
                     android:id="@+id/iconFacilities"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
+                    android:background="@drawable/btn_green_selector"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:src="@drawable/img_btn_facilities"
                     android:contentDescription="Facilities"
                     android:scaleType="fitCenter"
@@ -124,6 +127,9 @@
                     android:id="@+id/iconEvents"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
+                    android:background="@drawable/btn_green_selector"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:src="@drawable/img_btn_events"
                     android:contentDescription="Events"
                     android:scaleType="fitCenter"
@@ -157,6 +163,9 @@
                     android:id="@+id/iconClubs"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
+                    android:background="@drawable/btn_green_selector"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:src="@drawable/img_btn_clubs"
                     android:contentDescription="Clubs"
                     android:scaleType="fitCenter"
@@ -190,6 +199,9 @@
                     android:id="@+id/iconSupport"
                     android:layout_width="0dp"
                     android:layout_height="0dp"
+                    android:background="@drawable/btn_green_selector"
+                    android:clickable="true"
+                    android:focusable="true"
                     android:src="@drawable/img_btn_support"
                     android:contentDescription="Support"
                     android:scaleType="fitCenter"
