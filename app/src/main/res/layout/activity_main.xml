@@ -83,7 +83,12 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:padding="0dp"
-                android:layout_margin="0dp">
+                android:layout_margin="0dp"
+                android:onClick="onTileClicked"
+                android:foreground="?attr/selectableItemBackground"
+
+                >
+
 
 
                 <FrameLayout
@@ -127,7 +132,10 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:padding="0dp"
-                android:layout_margin="0dp">
+                android:layout_margin="0dp"
+                android:onClick="onTileClicked"
+                android:foreground="?attr/selectableItemBackground"
+                >
 
                 <FrameLayout
                     android:id="@+id/squareEvents"
@@ -170,7 +178,10 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:padding="0dp"
-                android:layout_margin="0dp">
+                android:layout_margin="0dp"
+                android:onClick="onTileClicked"
+                android:foreground="?attr/selectableItemBackground"
+                >
 
                 <FrameLayout
                     android:id="@+id/squareClubs"
@@ -213,7 +224,10 @@
                 android:clickable="true"
                 android:focusable="true"
                 android:padding="0dp"
-                android:layout_margin="0dp">
+                android:layout_margin="0dp"
+                android:onClick="onTileClicked"
+                android:foreground="?attr/selectableItemBackground"
+                >
 
                 <FrameLayout
                     android:id="@+id/squareSupport"

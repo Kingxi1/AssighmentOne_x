@@ -81,7 +81,8 @@
                 android:background="@drawable/btn_green_selector"
                 android:clickable="true"
                 android:focusable="true"
-                android:padding="0dp">
+                android:padding="0dp"
+                android:onClick="onTileClicked">
 
                 <FrameLayout
                     android:id="@+id/squareFacilities"
@@ -123,7 +124,8 @@
                 android:background="@drawable/btn_green_selector"
                 android:clickable="true"
                 android:focusable="true"
-                android:padding="0dp">
+                android:padding="0dp"
+                android:onClick="onTileClicked">
 
                 <FrameLayout
                     android:id="@+id/squareEvents"
@@ -165,7 +167,8 @@
                 android:background="@drawable/btn_green_selector"
                 android:clickable="true"
                 android:focusable="true"
-                android:padding="0dp">
+                android:padding="0dp"
+                android:onClick="onTileClicked">
 
                 <FrameLayout
                     android:id="@+id/squareClubs"
@@ -207,7 +210,8 @@
                 android:background="@drawable/btn_green_selector"
                 android:clickable="true"
                 android:focusable="true"
-                android:padding="0dp">
+                android:padding="0dp"
+                android:onClick="onTileClicked">
 
                 <FrameLayout
                     android:id="@+id/squareSupport"
