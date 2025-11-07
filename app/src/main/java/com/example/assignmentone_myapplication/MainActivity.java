@@ -14,14 +14,11 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
     }
 
-    // Called by 4 tiles via android:onClick on each cell
+    // Called when a tile is clicked
     public void onTileClicked(View v) {
-        int index = 0; // default
-        int id = v.getId();
-        if (id == R.id.cellFacilities) index = 0;
-        else if (id == R.id.cellEvents) index = 1;
-        else if (id == R.id.cellClubs) index = 2;
-        else if (id == R.id.cellSupport) index = 3;
+
+        // Read index directly from tag (string → int)
+        int index = Integer.parseInt(v.getTag().toString());
 
         Intent intent = new Intent(this, DetailActivity.class);
         intent.putExtra(DetailActivity.EXTRA_INDEX, index);

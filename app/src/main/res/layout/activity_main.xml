@@ -84,6 +84,7 @@
                 android:focusable="true"
                 android:padding="0dp"
                 android:layout_margin="0dp"
+                android:tag="0"
                 android:onClick="onTileClicked"
                 android:foreground="?attr/selectableItemBackground"
 
@@ -133,6 +134,7 @@
                 android:focusable="true"
                 android:padding="0dp"
                 android:layout_margin="0dp"
+                android:tag="0"
                 android:onClick="onTileClicked"
                 android:foreground="?attr/selectableItemBackground"
                 >
@@ -179,6 +181,7 @@
                 android:focusable="true"
                 android:padding="0dp"
                 android:layout_margin="0dp"
+                android:tag="0"
                 android:onClick="onTileClicked"
                 android:foreground="?attr/selectableItemBackground"
                 >
@@ -225,6 +228,7 @@
                 android:focusable="true"
                 android:padding="0dp"
                 android:layout_margin="0dp"
+                android:tag="0"
                 android:onClick="onTileClicked"
                 android:foreground="?attr/selectableItemBackground"
                 >
