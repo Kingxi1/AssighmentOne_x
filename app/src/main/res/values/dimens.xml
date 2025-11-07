@@ -5,4 +5,15 @@
     <dimen name="banner_text_padding">12dp</dimen>
     <dimen name="tile_radius">8dp</dimen>
     <dimen name="tile_inner_padding">16dp</dimen>
+
+    <dimen name="space_2">2dp</dimen>
+    <dimen name="space_8">@dimen/tile_spacing</dimen>
+    <dimen name="space_12">@dimen/screen_margin</dimen>
+    <dimen name="space_16">@dimen/tile_inner_padding</dimen>
+    <dimen name="radius_16">16dp</dimen>
+    <dimen name="divider_1">1dp</dimen>
+
+    <dimen name="text_14">14sp</dimen>
+    <dimen name="text_16">16sp</dimen>
+    <dimen name="text_22">22sp</dimen>
 </resources>

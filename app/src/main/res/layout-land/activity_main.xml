@@ -35,7 +35,7 @@
         <View
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@drawable/banner_scrim"/>
+            android:background="@drawable/shape_header_scrim"/>
 
         <TextView
             android:id="@+id/tvBanner"
