@@ -15,5 +15,9 @@
 
     <dimen name="text_14">14sp</dimen>
     <dimen name="text_16">16sp</dimen>
-    <dimen name="text_22">22sp</dimen>
+
+    <dimen name="text_22">42sp</dimen>
+
+    <dimen name="icon_56">90dp</dimen>
+
 </resources>
